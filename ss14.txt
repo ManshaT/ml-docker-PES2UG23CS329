@@ -1,0 +1,2 @@
+PES2UG23CS329
+docker image prune -a
